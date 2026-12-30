@@ -70,6 +70,9 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    const consentScript = document.createElement("script");
+    consentScript.src = `${getBasePath()}assets/js/consent.js`;
+    document.body.appendChild(consentScript);
     const basePath = getBasePath();
 
     const injections = [
